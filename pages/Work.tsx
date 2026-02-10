@@ -4,67 +4,77 @@ import { Heading, Text, List } from '../components/Typography';
 
 const Work: React.FC = () => {
   return (
-    <section>
-      <div className="mb-16">
+    <section className="max-w-4xl mx-auto">
+      <div className="mb-20 md:mb-32 max-w-2xl">
         <Heading level={1}>Selected Engagements</Heading>
         <Text secondary>
-          Due to the sensitive nature of the work, specific client names are withheld. These summaries reflect the scope and nature of past mandates.
+          I work quietly and selectively. The examples below reflect representative engagements rather than an exhaustive client list.
         </Text>
       </div>
 
-      <div className="space-y-12">
-        <div>
-          <h3 className="text-[17px] font-bold text-[#121212] mb-1">Logistics & Supply Chain</h3>
-          <Text>
-            Led the post-acquisition integration of a regional distribution network for a FTSE 100 industrial group, resolving deep-seated operational redundancies within six months.
-          </Text>
+      <div className="space-y-16 mb-32">
+        <div className="group border-b border-gray-100 pb-12 transition-colors hover:border-[#121212]">
+          <h3 className="text-[15px] font-bold uppercase tracking-widest text-[#707070] mb-4">Standard Bank (South Africa)</h3>
+          <p className="text-[18px] md:text-[20px] text-[#222222] leading-[1.6]">
+            Advisory on scaling and stabilising an existing bank agency network, with focus on governance, execution risk, and operational resilience.
+          </p>
         </div>
 
-        <div>
-          <h3 className="text-[17px] font-bold text-[#121212] mb-1">Private Equity Portfolio</h3>
-          <Text>
-            Acted as interim advisor for a distressed software-as-a-service provider, stabilizing churn and re-architecting the go-to-market strategy prior to a successful secondary sale.
-          </Text>
+        <div className="group border-b border-gray-100 pb-12 transition-colors hover:border-[#121212]">
+          <h3 className="text-[15px] font-bold uppercase tracking-widest text-[#707070] mb-4">bKash (Bangladesh)</h3>
+          <p className="text-[18px] md:text-[20px] text-[#222222] leading-[1.6]">
+            Designed the foundational agent network framework during early-stage scale-up.
+          </p>
         </div>
 
-        <div>
-          <h3 className="text-[17px] font-bold text-[#121212] mb-1">Financial Services</h3>
-          <Text>
-            Facilitated a complex multi-party restructuring of a boutique investment firm's governance model following a sudden leadership transition.
-          </Text>
+        <div className="group border-b border-gray-100 pb-12 transition-colors hover:border-[#121212]">
+          <h3 className="text-[15px] font-bold uppercase tracking-widest text-[#707070] mb-4">Paga (Nigeria)</h3>
+          <p className="text-[18px] md:text-[20px] text-[#222222] leading-[1.6]">
+            Developed the super-agent / aggregator model to support scalable distribution and liquidity management.
+          </p>
         </div>
+      </div>
 
-        <div>
-          <h3 className="text-[17px] font-bold text-[#121212] mb-1">Energy Infrastructure</h3>
-          <Text>
-            Provided strategic oversight for a pan-European infrastructure project facing regulatory delays, establishing a new framework for stakeholder communication and risk mitigation.
+      <div className="mb-32">
+        <Heading level={2}>Thought leadership</Heading>
+        <div className="bg-[#f8f8f8] p-8 md:p-12 rounded-sm inline-block">
+          <p className="text-xl md:text-2xl font-serif text-[#121212] italic mb-4">"Bridges to Cash"</p>
+          <Text secondary>
+            Co-author of academic paper on liquidity management in mobile money agent networks and financial inclusion.
           </Text>
         </div>
       </div>
 
-      <div>
-        <Heading level={2}>Engagement Formats</Heading>
-        <Text>
-          I offer three primary engagement structures tailored to the urgency and complexity of the problem:
-        </Text>
-        <List items={[
-          "Project-Based Mandate: Defined deliverables with a fixed timeline and fee structure.",
-          "Retained Advisor: Ongoing monthly availability for boards and CEOs requiring a sounding board for ad-hoc strategic issues.",
-          "Interim Special Envoy: High-intensity, full-time presence during critical 90-day transition periods."
-        ]} />
-      </div>
-
-      <div className="mt-20 p-8 border border-gray-100 rounded-sm bg-[#fafafa]">
-        <Heading level={3}>When I’m Not a Fit</Heading>
-        <Text secondary>
-          To maintain the quality of my advice, I decline mandates that fall outside my core competencies. I am likely not the right choice for:
-        </Text>
-        <List items={[
-          "General management consulting or high-volume data analysis.",
-          "Marketing, branding, or growth-hacking initiatives.",
-          "Organizations seeking a 'yes-man' to validate existing internal biases.",
-          "Long-term operational roles (I specialize in the 'gap', not the 'steady state')."
-        ]} />
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-16 mb-32">
+        <div>
+          <Heading level={2}>Engagement formats</Heading>
+          <List items={[
+            "Operational diagnostic & reset sprints (2–4 weeks)",
+            "Interim operational stewardship (part-time, defined mandate)",
+            "Board and investor advisory on execution risk, liquidity, and governance",
+            "Transition, handover, and reputationally safe exit support"
+          ]} />
+        </div>
+        
+        <div className="bg-[#121212] p-8 md:p-12 text-white rounded-sm">
+          <h2 className="text-xl font-serif font-bold mb-6">When I’m not a fit</h2>
+          <div className="opacity-80 text-[15px] leading-relaxed">
+            <ul className="space-y-6">
+              <li className="flex items-start gap-4">
+                <span className="shrink-0 text-gray-500">/</span>
+                <p>If you are looking for growth hacking, pitch decks, or fundraising support</p>
+              </li>
+              <li className="flex items-start gap-4">
+                <span className="shrink-0 text-gray-500">/</span>
+                <p>If execution authority cannot be delegated</p>
+              </li>
+              <li className="flex items-start gap-4">
+                <span className="shrink-0 text-gray-500">/</span>
+                <p>If difficult operational or governance issues are off-limits</p>
+              </li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
   );
